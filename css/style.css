@@ -1,0 +1,47 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 18px;
+  line-height: 1.5;
+  color: #2b1b25;
+  background: #fffaf5;
+}
+
+/* The colours in the design:
+   plum   #5a2a4a  (header, footer, headings, prices)
+   pink   #fbe9ee  (behind the first section)
+   yellow #e0a526  (the button)
+   line   #ead9df  (around each card)
+   white  #ffffff  (cards, and the text on plum) */
+
+.site-header {
+  background: #5a2a4a;
+  color: #ffffff;
+  padding: 16px;
+  text-align: center;
+}
+
+.site-name {
+  margin: 0 0 8px;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.site-header ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+}
+
+.site-header a {
+  color: #ffffff;
+  display: inline-block;
+  padding: 8px 0;
+}
